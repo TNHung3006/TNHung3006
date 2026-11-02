@@ -26,7 +26,7 @@
 </p>
 
 **Tools:**
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="tools" />
 
 ---
 
