@@ -12,7 +12,7 @@
 
 - 🎓 Sinh viên **Công nghệ phần mềm**
 - 🎯 Định hướng: **Tester/QA** hoặc **Dev**
-- 🌦️ Đang làm: **dự án ứng dụng thời tiết** (Weather App)
+- 🌦️ Đang làm: **dự án LLM + RAG**
 - 📚 Đang học: kiểm thử phần mềm (test case, bug report, automation), phát triển web
 
 ---
@@ -34,9 +34,9 @@
 
 | Project | Mô tả | Tech |
 |---|---|---|
-| 🌦️ **Weather App** *(đang làm)* | Ứng dụng xem thời tiết theo thời gian thực | C#, SQL Server |
+| 🌦️ **AI Agent + RAG** *(đang làm)* | Hệ Thống Trợ Lý Quản Trị & Tự Động Hóa Nghiệp Vụ Cho SMEs (AI Agent + RAG) | C#, TypeScript |
 | 🎮 [Donet-Mini-Game-Survival](https://github.com/TNHung3006/Donet-Mini-Game-Survival) | Mini game sinh tồn | C# |
-| 🗄️ [Database-SQL-Server](https://github.com/TNHung3006/Database-SQL-Server) | Bài tập & thực hành cơ sở dữ liệu | T-SQL |
+| 🗄️ [sdlc-multi-agent-sandbox](https://github.com/TNHung3006/sdlc-multi-agent-sandbox) | Vertical Multi-Agent cho SDLC (Code Review, Unit Test & Docker Sandbox) | Python, TypeScript |
 | 🚚 [dinh-tuyen-spx-open-source](https://github.com/TNHung3006/dinh-tuyen-spx-open-source) | Dự án mã nguồn mở về định tuyến đường đi | PHP |
 
 ---
