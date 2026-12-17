@@ -13,7 +13,7 @@
 - 🎓 Sinh viên **Công nghệ phần mềm**
 - 🎯 Định hướng: **Tester/QA** hoặc **Dev**
 - 🌦️ Đang làm: **dự án LLM + RAG**
-- 📚 Đang học: kiểm thử phần mềm (test case, bug report, automation), phát triển web
+- 📚 Đang học: AI + LLM áp dụng vào kiểm thử và phát triển phần mềm
 
 ---
 
