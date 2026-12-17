@@ -11,7 +11,7 @@
 ## 👨‍💻 About me
 
 - 🎓 Sinh viên **Công nghệ phần mềm**
-- 🎯 Định hướng: **Tester/QA** hoặc **Dev Fullstack**
+- 🎯 Định hướng: **Tester/QA** hoặc **Dev**
 - 🌦️ Đang làm: **dự án ứng dụng thời tiết** (Weather App)
 - 📚 Đang học: kiểm thử phần mềm (test case, bug report, automation), phát triển web
 
