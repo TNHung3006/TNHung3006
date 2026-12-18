@@ -12,7 +12,7 @@
 
 - 🎓 Sinh viên **Công nghệ phần mềm**
 - 🎯 Định hướng: **Tester/QA** hoặc **Dev**
-- 🌦️ Đang làm: **dự án LLM + RAG**
+- 📚 Đang làm: **dự án LLM + RAG**
 - 📚 Đang học: AI + LLM áp dụng vào kiểm thử và phát triển phần mềm
 
 ---
@@ -34,7 +34,7 @@
 
 | Project | Mô tả | Tech |
 |---|---|---|
-| 🌦️ **AI Agent + RAG** *(đang làm)* | Hệ Thống Trợ Lý Quản Trị & Tự Động Hóa Nghiệp Vụ Cho SMEs (AI Agent + RAG) | C#, TypeScript |
+| 📚 **AI Agent + RAG** *(đang làm)* | Hệ Thống Trợ Lý Quản Trị & Tự Động Hóa Nghiệp Vụ Cho SMEs (AI Agent + RAG) | C#, TypeScript |
 | 🎮 [Donet-Mini-Game-Survival](https://github.com/TNHung3006/Donet-Mini-Game-Survival) | Mini game sinh tồn | C# |
 | 🗄️ [sdlc-multi-agent-sandbox](https://github.com/TNHung3006/sdlc-multi-agent-sandbox) | Vertical Multi-Agent cho SDLC (Code Review, Unit Test & Docker Sandbox) | Python, TypeScript |
 | 🚚 [dinh-tuyen-spx-open-source](https://github.com/TNHung3006/dinh-tuyen-spx-open-source) | Dự án mã nguồn mở về định tuyến đường đi | PHP |
